@@ -1,10 +1,12 @@
 ﻿namespace YMH219_Translator
 {
-    internal class Program
+    internal static class Program
     {
-        static void Main(string[] args)
+        [STAThread]
+        static void Main()
         {
-            Console.WriteLine("Hello, World!");
+            ApplicationConfiguration.Initialize();
+            Application.Run(new Form1());
         }
     }
 }
